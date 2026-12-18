@@ -164,3 +164,6 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+# Liftoff Monetize (AdMob mediation)
+vungle.com, 6b2567dcf164113c6586ac31, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2567dcf164113c6586ac31, DIRECT, c107d686becd2d77
